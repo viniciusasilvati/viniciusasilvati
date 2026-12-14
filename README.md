@@ -1,6 +1,5 @@
 # Olá! Seja bem-vindo ao meu GitHub!
 
----
 
 ## 👨‍💻 Sobre Mim
 
@@ -12,26 +11,22 @@ Tenho interesse em desenvolvimento de software e estou direcionando minha carrei
 
 Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus conhecimentos em desenvolvimento Back-end e Front-end, além de ferramentas e tecnologias utilizadas no mercado.
 
----
 
 ## 📌 Posição Atual
 
 - 💻 **Analista de TI** @ EBMAC
 
----
 
 ## 🎓 Formação
 
-- 🎓 **Análise e Desenvolvimento de Sistemas** — UNOPAR
+- 🎓 **Análise e Desenvolvimento de Sistemas** - UNOPAR
 
----
 
 ## 📫 Contatos
 
 - 🔗 **LinkedIn:** [linkedin.com/in/viniciusasilvati](https://www.linkedin.com/in/viniciusasilvati/)
 - 📧 **E-mail:** [viniciusasilva.ti@gmail.com](mailto:viniciusasilva.ti@gmail.com)
 
----
 
 ## 🛠️ Tecnologias e Ferramentas
 
@@ -58,14 +53,12 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 
 </div>
 
----
 
 ## 📊 GitHub Stats
 
 ![Vinicius Silva Status](https://github-readme-stats.shion.dev/api?username=viniciusasilvati&theme=aura&hide_border=false&include_all_commits=false&count_private=false)
 ![Vinicius Silva Status](https://streak-stats.demolab.com/?user=viniciusasilvati&theme=aura&hide_border=false)<br/>
 
----
 
 ## 🎯 Objetivos
 - Evoluir minhas habilidades como desenvolvedor Full Stack.
