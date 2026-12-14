@@ -39,9 +39,8 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 
 <div style="display: flex; gap: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" weight="40" width="40"/>    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original-wordmark.svg" weight="40" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" weight="40" width="40"/>     
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" weight="40" width="40"/>    
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original-wordmark.svg" weight="40" width="40"/>    
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" weight="40" width="40"/>    
 </div>
 
 <br/>
@@ -83,4 +82,4 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 ## 📚 Sempre aprendendo
 Acredito que a tecnologia está em constante evolução e que o aprendizado contínuo é essencial para crescer profissionalmente. Estou sempre buscando novos conhecimentos, desafios e oportunidades para transformar ideias em soluções.
 
-### Seja bem-vindo ao meu espaço de aprendizado e desenvolvimento! 🚀
+### Seja bem-vindo ao meu espaço de aprendizado e desenvolvimento!
