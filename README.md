@@ -43,16 +43,12 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" weight="40" width="40"/>    
 </div>
 
-<br/>
-
 ### ☁️ Databases
 
 <div style="display: flex; gap: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" weight="40" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" weight="40" width="40"/>       
 </div>
-
-<br/>
 
 ### 🛠️ Ferramentas
 
