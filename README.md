@@ -1,66 +1,65 @@
-# Hey there! I'm Vinicius Silva
+# Olá! Seja bem-vindo ao meu GitHub!
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 Sobre Mim
 
-> IT Analyst
+> Analista de TI
 
-Currently working as an IT Analyst at a logistics company, where I have automated manual processes using Python to improve efficiency and productivity.
+Sou profissional de Tecnologia da Informação, atualmente atuando como Analista de TI e formado em Análise e Desenvolvimento de Sistemas.
 
-I’m currently pursuing a degree in Systems Analysis and Development, with my studies focused on backend development using Python and FastAPI.
+Tenho interesse em desenvolvimento de software e estou direcionando minha carreira para me tornar um Desenvolvedor Full Stack, buscando aprimorar meus conhecimentos e desenvolver soluções eficientes, escaláveis e de qualidade.
 
-My goal is to become a Full Stack Developer, and I’m constantly working to improve my skills through studies, projects, and practical experience.
-
----
-
-## 📌 Current Role
-
-- 💻 **IT Analyst** @ EBMAC
+Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus conhecimentos em desenvolvimento Back-end e Front-end, além de ferramentas e tecnologias utilizadas no mercado.
 
 ---
 
-## 🎓 Education
+## 📌 Posição Atual
 
-- 🎓 **Systems Analysis and Development** — UNOPAR
+- 💻 **Analista de TI** @ EBMAC
 
 ---
 
-## 📫 Let's Connect
+## 🎓 Formação
+
+- 🎓 **ANÁLISE E DESENVOLVIMENTO DE SISTEMAS** — UNOPAR
+
+---
+
+## 📫 Contatos
 
 - 🔗 **LinkedIn:** [linkedin.com/in/viniciusasilvati](https://www.linkedin.com/in/viniciusasilvati/)
 - 📧 **E-mail:** [viniciusasilva.ti@gmail.com](mailto:viniciusasilva.ti@gmail.com)
 
 ---
 
-## 🛠️ Technologies and Tools
+## 🛠️ Tecnologias e Ferramentas
 
-### 🛠️ Languages & Frameworks
+### 🛠️ Linguagens & Frameworks
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" weight="40" width="40"/>    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" weight="40" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" weight="40" width="40"/>    
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original-wordmark.svg" weight="40" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" weight="40" width="40"/>     
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" weight="40" width="40"/>    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" weight="40" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" weight="40" width="40"/>
 </div>
 
 <br/>
 
-### ☁️ Databases & Cloud
+### ☁️ Databases
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" weight="40" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" weight="40" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" weight="40" width="40"/>       
 </div>
 
 <br/>
 
-### 🛠️ Dev & Testing
+### 🛠️ Ferramentas
 
 <div style="display: flex; gap: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" weight="40" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" weight="40" width="40"/>
 
 </div>
 
@@ -72,3 +71,16 @@ My goal is to become a Full Stack Developer, and I’m constantly working to imp
 ![Vinicius Silva Status](https://streak-stats.demolab.com/?user=viniciusasilvati&theme=aura&hide_border=false)<br/>
 
 ---
+
+## 🎯 Objetivos
+- Evoluir minhas habilidades como desenvolvedor Full Stack.
+- Aprofundar meus conhecimentos em Java e Spring Boot.
+- Desenvolver interfaces modernas utilizando React.
+- Aprimorar conhecimentos em bancos de dados relacionais.
+- Trabalhar com containers e ambientes utilizando Docker.
+- Desenvolver projetos práticos aplicando boas práticas de programação.
+
+## 📚 Sempre aprendendo
+Acredito que a tecnologia está em constante evolução e que o aprendizado contínuo é essencial para crescer profissionalmente. Estou sempre buscando novos conhecimentos, desafios e oportunidades para transformar ideias em soluções.
+
+Seja bem-vindo ao meu espaço de aprendizado e desenvolvimento! 🚀
