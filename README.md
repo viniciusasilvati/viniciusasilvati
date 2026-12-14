@@ -17,12 +17,12 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 - 💻 **Analista de TI** @ EBMAC
 
 
-## 🎓 Formação
+## 🎓 Formação Acadêmica
 
 - 🎓 **Análise e Desenvolvimento de Sistemas** - UNOPAR
 
 
-## 📫 Contatos
+## 📫 Entre em contato
 
 - 🔗 **LinkedIn:** [linkedin.com/in/viniciusasilvati](https://www.linkedin.com/in/viniciusasilvati/)
 - 📧 **E-mail:** [viniciusasilva.ti@gmail.com](mailto:viniciusasilva.ti@gmail.com)
@@ -38,7 +38,7 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" weight="40" width="40"/>    
 </div>
 
-### ☁️ Databases
+### ☁️ Bancos de dados
 
 <div style="display: flex; gap: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" weight="40" width="40"/>
