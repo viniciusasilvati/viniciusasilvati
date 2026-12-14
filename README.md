@@ -6,7 +6,7 @@
 
 > Analista de TI
 
-Sou profissional de Tecnologia da Informação, atualmente atuando como Analista de TI e formado em Análise e Desenvolvimento de Sistemas.
+Atualmente atuando como Analista de TI e formado em Análise e Desenvolvimento de Sistemas.
 
 Tenho interesse em desenvolvimento de software e estou direcionando minha carreira para me tornar um Desenvolvedor Full Stack, buscando aprimorar meus conhecimentos e desenvolver soluções eficientes, escaláveis e de qualidade.
 
