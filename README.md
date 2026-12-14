@@ -22,7 +22,7 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 
 ## 🎓 Formação
 
-- 🎓 **ANÁLISE E DESENVOLVIMENTO DE SISTEMAS** — UNOPAR
+- 🎓 **Análise e Desenvolvimento de Sistemas** — UNOPAR
 
 ---
 
@@ -83,4 +83,4 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 ## 📚 Sempre aprendendo
 Acredito que a tecnologia está em constante evolução e que o aprendizado contínuo é essencial para crescer profissionalmente. Estou sempre buscando novos conhecimentos, desafios e oportunidades para transformar ideias em soluções.
 
-Seja bem-vindo ao meu espaço de aprendizado e desenvolvimento! 🚀
+### Seja bem-vindo ao meu espaço de aprendizado e desenvolvimento! 🚀
