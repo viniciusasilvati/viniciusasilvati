@@ -64,14 +64,6 @@ My goal is to become a Full Stack Developer, and I’m constantly working to imp
 
 </div>
 
-<br/>
-
-### 🖥️ Infra & DevOps
-
-<div style="display: flex; gap: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" weight="40" width="40"/>
-</div>
-
 ---
 
 ## 📊 GitHub Stats
