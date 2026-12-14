@@ -49,7 +49,7 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 
 <div style="display: flex; gap: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" weight="40" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" weight="40" width="40"/>       
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" weight="40" width="40"/>       
 </div>
 
 <br/>
@@ -57,7 +57,7 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 ### 🛠️ Ferramentas
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" weight="40" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original-wordmark.svg" weight="40" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" weight="40" width="40"/>
 
 </div>
