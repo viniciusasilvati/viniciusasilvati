@@ -20,7 +20,7 @@ jobs:
       - name: Generate streak stats
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=github-dark-blue&disable_animations=true&mode=weekly
+          options: user=viniciusasilvati&theme=github-dark-blue&disable_animations=true&mode=weekly
           path: profile/streak.svg
 
       - name: Commit streak stats
