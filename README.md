@@ -2,6 +2,7 @@
 
 ## 👨‍💻 Sobre Mim
 > Desenvolvedor Back-end
+
 Graduado em Análise e Desenvolvimento de Sistemas, com atuação na área de TI e experiência no desenvolvimento de automações e soluções utilizando Python, SQL Server e APIs REST.
 
 Tenho interesse em desenvolvimento de software e estou direcionando minha carreira para me tornar um Desenvolvedor Back-end, buscando aprimorar meus conhecimentos e desenvolver soluções eficientes, escaláveis e de qualidade.
