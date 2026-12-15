@@ -1,4 +1,4 @@
-# Olá👋, eu sou o Vinícius!
+# Olá👋, eu sou o Vinicius!
 
 ## 👨‍💻 Sobre Mim
 > Desenvolvedor Back-end
