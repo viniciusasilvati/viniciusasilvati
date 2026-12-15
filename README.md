@@ -1,4 +1,4 @@
-# Olá 👋, eu sou o Vinicius!
+# Olá👋, eu sou o Vinicius!
 
 
 ### 👨‍💻 Sobre Mim
