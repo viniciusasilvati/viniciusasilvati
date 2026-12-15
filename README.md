@@ -51,7 +51,7 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 
 ### 📊 GitHub Stats
 
-![Vinicius Silva Status](https://streak-stats.demolab.com/?user=viniciusasilvati&theme=aura&hide_border=false)<br/>
+![Vinicius Silva Status](@)<br/>
 
 ### 📌 Objetivos
 - Evoluir minhas habilidades como desenvolvedor Back-end.
