@@ -5,20 +5,20 @@
 
 > Desenvolvedor Full Stack
 
-Atualmente atuando como Analista de TI e formado em Análise e Desenvolvimento de Sistemas.
+Atualmente atuando como Assistente de TI e formado em Análise e Desenvolvimento de Sistemas.
 
-Tenho interesse em desenvolvimento de software e estou direcionando minha carreira para me tornar um Desenvolvedor Full Stack, buscando aprimorar meus conhecimentos e desenvolver soluções eficientes, escaláveis e de qualidade.
+Tenho interesse em desenvolvimento de software e estou direcionando minha carreira para me tornar um Desenvolvedor Back-end, buscando aprimorar meus conhecimentos e desenvolver soluções eficientes, escaláveis e de qualidade.
 
-Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus conhecimentos em desenvolvimento Back-end e Front-end, além de ferramentas e tecnologias utilizadas no mercado.
+Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus conhecimentos em desenvolvimento Back-end, além de ferramentas e tecnologias utilizadas no mercado.
 
 
-### 📌 Posição Atual
+### 💻 Posição Atual
 
-- 💻 **Assistente de TI** @ EBMAC
+- **Assistente de TI** @ EBMAC
 
 ### 🎓 Formação 
 
-- 🎓 **Análise e Desenvolvimento de Sistemas** - UNOPAR
+- **Análise e Desenvolvimento de Sistemas** - UNOPAR
 
 ### 📫 Contato
 
@@ -27,22 +27,21 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 
 ## 🛠️ Tecnologias
 
-### 🛠️ Linguagens & Frameworks
+### Linguagens & Frameworks
 
 <div style="display: flex; gap: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" weight="40" width="40"/>    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" weight="40" width="40"/>    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" weight="40" width="40"/>    
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" weight="40" width="40"/>       
 </div>
 
-### ☁️ Bancos de Dados
+### Bancos de Dados
 
 <div style="display: flex; gap: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" weight="40" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" weight="40" width="40"/>       
 </div>
 
-### 🛠️ Ferramentas & DevOps
+### Ferramentas & DevOps
 
 <div style="display: flex; gap: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" weight="40" width="40"/>
@@ -55,10 +54,9 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 ![Vinicius Silva Status](https://github-readme-stats.shion.dev/api?username=viniciusasilvati&theme=aura&hide_border=false&include_all_commits=false&count_private=false)
 ![Vinicius Silva Status](https://streak-stats.demolab.com/?user=viniciusasilvati&theme=aura&hide_border=false)<br/>
 
-### 🎯 Objetivos
-- Evoluir minhas habilidades como desenvolvedor Full Stack.
+### 📌 Objetivos
+- Evoluir minhas habilidades como desenvolvedor Back-end.
 - Aprofundar meus conhecimentos em Java e Spring Boot.
-- Desenvolver interfaces modernas utilizando React.
 - Aprimorar conhecimentos em bancos de dados relacionais.
 - Trabalhar com containers e ambientes utilizando Docker.
 - Desenvolver projetos práticos aplicando boas práticas de programação.
