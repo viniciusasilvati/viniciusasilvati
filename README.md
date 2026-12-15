@@ -1,15 +1,13 @@
-# Olá👋, eu sou o Vinicius!
-
+# Olá👋, eu sou o Vinícius!
 
 ### 👨‍💻 Sobre Mim
-
 > Desenvolvedor Back-end
 
 Atualmente atuando como Assistente de TI e formado em Análise e Desenvolvimento de Sistemas.
 
 Tenho interesse em desenvolvimento de software e estou direcionando minha carreira para me tornar um Desenvolvedor Back-end, buscando aprimorar meus conhecimentos e desenvolver soluções eficientes, escaláveis e de qualidade.
 
-Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus conhecimentos em desenvolvimento Back-end, além de ferramentas e tecnologias utilizadas no mercado.
+Estou focado no ecossistema Java, trabalhando para aprofundar meus conhecimentos em desenvolvimento Back-end, além de ferramentas e tecnologias utilizadas no mercado.
 
 
 ## 💻 Posição Atual
