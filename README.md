@@ -37,7 +37,7 @@ Atualmente estou focado no ecossistema Java, trabalhando para aprofundar meus co
 </div>
 
 ## 📊 GitHub Stats
-[![GitHub Streak](https://streak-stats.demolab.com?user=viniciusasilvati&theme=github-dark-blue&mode=weekly)](https://git.io/streak-stats)<br/>
+[![GitHub Streak](https://streak-stats.demolab.com?user=viniciusasilvati&theme=github-dark-blue&mode=weekly)]<br/>
 
 ## 📌 Objetivos
 - Evoluir minhas habilidades como desenvolvedor Back-end.
