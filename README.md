@@ -3,7 +3,7 @@
 
 ### 👨‍💻 Sobre Mim
 
-> Desenvolvedor Full Stack
+> Desenvolvedor Back-end
 
 Atualmente atuando como Assistente de TI e formado em Análise e Desenvolvimento de Sistemas.
 
