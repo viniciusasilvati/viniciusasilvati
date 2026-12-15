@@ -1,9 +1,9 @@
-# Olá! Seja bem-vindo ao meu GitHub!
+# Olá! Eu sou o Vinicius!
 
 
-## 👨‍💻 Sobre Mim
+### 👨‍💻 Sobre Mim
 
-> Analista de TI
+> Desenvolvedor Full Stack
 
 Atualmente atuando como Analista de TI e formado em Análise e Desenvolvimento de Sistemas.
 
@@ -12,55 +12,50 @@ Tenho interesse em desenvolvimento de software e estou direcionando minha carrei
 Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus conhecimentos em desenvolvimento Back-end e Front-end, além de ferramentas e tecnologias utilizadas no mercado.
 
 
-## 📌 Posição Atual
+### 📌 Posição Atual
 
-- 💻 **Analista de TI** @ EBMAC
+- 💻 **Assistente de TI** @ EBMAC
 
-
-## 🎓 Formação Acadêmica
+### 🎓 Formação 
 
 - 🎓 **Análise e Desenvolvimento de Sistemas** - UNOPAR
 
-
-## 📫 Onde me encontrar
+### 📫 Contato
 
 - 🔗 **LinkedIn:** [@viniciusasilvati](https://www.linkedin.com/in/viniciusasilvati/)
 - 📧 **E-mail:** [@viniciusasilva.ti](mailto:viniciusasilva.ti@gmail.com)
 
-
-## 🛠️ Tecnologias e Ferramentas
+## 🛠️ Tecnologias
 
 ### 🛠️ Linguagens & Frameworks
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" weight="40" width="40"/>    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original-wordmark.svg" weight="40" width="40"/>    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" weight="40" width="40"/>    
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" weight="40" width="40"/>    
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" weight="40" width="40"/>    
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" weight="40" width="40"/>    
 </div>
 
-### ☁️ Bancos de dados
+### ☁️ Bancos de Dados
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" weight="40" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" weight="40" width="40"/>       
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" weight="40" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" weight="40" width="40"/>       
 </div>
 
-### 🛠️ Ferramentas
+### 🛠️ Ferramentas & DevOps
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original-wordmark.svg" weight="40" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" weight="40" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" weight="40" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" weight="40" width="40"/>
 
 </div>
 
-
-## 📊 GitHub Stats
+### 📊 GitHub Stats
 
 ![Vinicius Silva Status](https://github-readme-stats.shion.dev/api?username=viniciusasilvati&theme=aura&hide_border=false&include_all_commits=false&count_private=false)
 ![Vinicius Silva Status](https://streak-stats.demolab.com/?user=viniciusasilvati&theme=aura&hide_border=false)<br/>
 
-
-## 🎯 Objetivos
+### 🎯 Objetivos
 - Evoluir minhas habilidades como desenvolvedor Full Stack.
 - Aprofundar meus conhecimentos em Java e Spring Boot.
 - Desenvolver interfaces modernas utilizando React.
@@ -68,7 +63,5 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 - Trabalhar com containers e ambientes utilizando Docker.
 - Desenvolver projetos práticos aplicando boas práticas de programação.
 
-## 📚 Sempre aprendendo
+### 📚 Sempre aprendendo
 Acredito que a tecnologia está em constante evolução e que o aprendizado contínuo é essencial para crescer profissionalmente. Estou sempre buscando novos conhecimentos, desafios e oportunidades para transformar ideias em soluções.
-
-### Seja bem-vindo ao meu espaço de aprendizado e desenvolvimento!
