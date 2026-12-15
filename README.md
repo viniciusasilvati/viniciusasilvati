@@ -46,19 +46,18 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 <div style="display: flex; gap: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" weight="40" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" weight="40" width="40"/>
-
 </div>
 
-### 📊 GitHub Stats
+## 📊 GitHub Stats
 
 ![Vinicius Silva Status](https://streak-stats.demolab.com/?user=viniciusasilvati&theme=aura&hide_border=false)<br/>
 
-### 📌 Objetivos
+## 📌 Objetivos
 - Evoluir minhas habilidades como desenvolvedor Back-end.
 - Aprofundar meus conhecimentos em Java e Spring Boot.
 - Aprimorar conhecimentos em bancos de dados relacionais.
 - Trabalhar com containers e ambientes utilizando Docker.
 - Desenvolver projetos práticos aplicando boas práticas de programação.
 
-### 📚 Sempre aprendendo
+## 📚 Sempre aprendendo
 Acredito que a tecnologia está em constante evolução e que o aprendizado contínuo é essencial para crescer profissionalmente. Estou sempre buscando novos conhecimentos, desafios e oportunidades para transformar ideias em soluções.
