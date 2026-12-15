@@ -10,14 +10,14 @@ Tenho interesse em desenvolvimento de software e estou direcionando minha carrei
 Atualmente estou focado no ecossistema Java, trabalhando para aprofundar meus conhecimentos em desenvolvimento Back-end, além de ferramentas e tecnologias utilizadas no mercado.
 
 ## 💻 Posição Atual
-- **Assistente de TI** @ EBMAC
+**Assistente de TI** @ EBMAC
 
 ## 🎓 Formação 
-- **Análise e Desenvolvimento de Sistemas** - UNOPAR
+**Análise e Desenvolvimento de Sistemas** - UNOPAR
 
 ## 📫 Contato
-- 🔗 **LinkedIn:** [in/viniciusasilvati](https://www.linkedin.com/in/viniciusasilvati/)
-- 📧 **E-mail:** [viniciusasilva.ti](mailto:viniciusasilva.ti@gmail.com)
+🔗 **LinkedIn:** [in/viniciusasilvati](https://www.linkedin.com/in/viniciusasilvati/)
+📧 **E-mail:** [viniciusasilva.ti](mailto:viniciusasilva.ti@gmail.com)
 
 ## 🛠️ Tecnologias
 ### Linguagens & Frameworks
@@ -37,7 +37,7 @@ Atualmente estou focado no ecossistema Java, trabalhando para aprofundar meus co
 </div>
 
 ## 📊 GitHub Stats
-[![GitHub Streak](https://streak-stats.demolab.com?user=viniciusasilvati&theme=github-dark-blue&mode=weekly)](https://git.io/streak-stats)<br/>
+![GitHub Streak](https://streak-stats.demolab.com?user=viniciusasilvati&theme=github-dark-blue&mode=weekly)<br/>
 
 ## 📌 Objetivos
 - Evoluir minhas habilidades como desenvolvedor Back-end.
