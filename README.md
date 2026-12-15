@@ -45,6 +45,3 @@ Atualmente estou focado no ecossistema Java, trabalhando para aprofundar meus co
 - Aprimorar conhecimentos em bancos de dados relacionais.
 - Trabalhar com containers e ambientes utilizando Docker.
 - Desenvolver projetos práticos aplicando boas práticas de programação.
-
-## 📚 Sempre aprendendo
-Acredito que a tecnologia está em constante evolução e que o aprendizado contínuo é essencial para crescer profissionalmente. Estou sempre buscando novos conhecimentos, desafios e oportunidades para transformar ideias em soluções.
