@@ -17,8 +17,8 @@ Estou focado no ecossistema Java, trabalhando para aprofundar meus conhecimentos
 - **Análise e Desenvolvimento de Sistemas** - UNOPAR
 
 ## 📫 Contato
-- 🔗 **LinkedIn:** [@viniciusasilvati](https://www.linkedin.com/in/viniciusasilvati/)
-- 📧 **E-mail:** [@viniciusasilva.ti](mailto:viniciusasilva.ti@gmail.com)
+- 🔗 **LinkedIn:** [linkedin.com/in/viniciusasilvati](https://www.linkedin.com/in/viniciusasilvati/)
+- 📧 **E-mail:** [viniciusasilva.ti@gmail.com](mailto:viniciusasilva.ti@gmail.com)
 
 ## 🛠️ Tecnologias
 ### Linguagens & Frameworks
