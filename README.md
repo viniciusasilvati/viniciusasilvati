@@ -51,7 +51,6 @@ Atualmente, estou focado no ecossistema Java, trabalhando para aprofundar meus c
 
 ### 📊 GitHub Stats
 
-![Vinicius Silva Status](https://github-readme-stats.shion.dev/api?username=viniciusasilvati&theme=aura&hide_border=false&include_all_commits=false&count_private=false)
 ![Vinicius Silva Status](https://streak-stats.demolab.com/?user=viniciusasilvati&theme=aura&hide_border=false)<br/>
 
 ### 📌 Objetivos
